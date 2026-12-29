@@ -1,0 +1,80 @@
+{
+  "agent_id": "f1eae5ab-d321-4d2c-a821-3bac10c60f72",
+  "agent_hostname": "Apples-MacBook-Pro.local",
+  "agent_ip": "192.168.1.40",
+  "scan_id": "79fcc811-9b91-42d6-bd2f-2270cb56881d",
+  "scan_started_at": "2026-01-24T12:03:53.669533",
+  "scan_completed_at": "2026-01-24T12:04:11.083693",
+  "vulnerabilities": [
+    {
+      "title": "Firewall Disabled on macOS",
+      "description": "macOS packet filter (pf) firewall is disabled",
+      "category": "network",
+      "type": "weak_firewall",
+      "risk_level": "medium",
+      "affected_resource": "Firewall",
+      "port": null,
+      "remediation": "Enable firewall: System Preferences > Security & Privacy > Firewall",
+      "cve_ids": [],
+      "cwe_ids": [
+        "CWE-16"
+      ],
+      "nist_references": [],
+      "evidence": {},
+      "discovered_at": "2026-01-24T12:04:11.083891",
+      "scanner_module": "deep_standalone_scanner",
+      "confidence": 1.0
+    },
+    {
+      "title": "Outdated Software: 62 packages need updates",
+      "description": "62 Homebrew packages have available updates",
+      "category": "host",
+      "type": "outdated_software",
+      "risk_level": "medium",
+      "affected_resource": "Installed Software",
+      "port": null,
+      "remediation": "Update packages: brew upgrade",
+      "cve_ids": [],
+      "cwe_ids": [
+        "CWE-1104"
+      ],
+      "nist_references": [],
+      "evidence": {},
+      "discovered_at": "2026-01-24T12:04:11.083908",
+      "scanner_module": "deep_standalone_scanner",
+      "confidence": 1.0
+    },
+    {
+      "title": "FileVault Disk Encryption Disabled",
+      "description": "Full disk encryption is not enabled",
+      "category": "host",
+      "type": "misconfiguration",
+      "risk_level": "medium",
+      "affected_resource": "FileVault",
+      "port": null,
+      "remediation": "Enable FileVault: System Preferences > Security & Privacy",
+      "cve_ids": [],
+      "cwe_ids": [
+        "CWE-311"
+      ],
+      "nist_references": [],
+      "evidence": {},
+      "discovered_at": "2026-01-24T12:04:11.083915",
+      "scanner_module": "deep_standalone_scanner",
+      "confidence": 1.0
+    }
+  ],
+  "total_vulnerabilities": 3,
+  "critical_count": 0,
+  "high_count": 0,
+  "medium_count": 3,
+  "low_count": 0,
+  "info_count": 0,
+  "scanned_services": [],
+  "scanned_ports": [],
+  "os_info": {
+    "os": "Darwin",
+    "version": "23.6.0",
+    "platform": "macOS-14.7.6-x86_64-i386-64bit"
+  }
+}

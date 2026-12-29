@@ -1,0 +1,52 @@
+{
+  "agent_id": "f6275f79-0981-4c13-b934-d9ab04636482",
+  "agent_hostname": "Apples-MacBook-Pro.local",
+  "agent_ip": "192.168.1.8",
+  "scan_id": "f4f5e865-f7ff-4f06-9fc1-a83e35b8a360",
+  "scan_started_at": "2025-12-15T15:06:02.498322Z",
+  "scan_completed_at": "2025-12-15T15:06:02.521889Z",
+  "vulnerabilities": [
+    {
+      "title": "Firewall Disabled",
+      "description": "macOS firewall is not active",
+      "category": "host",
+      "type": "host",
+      "risk_level": "medium",
+      "affected_resource": "Firewall",
+      "port": null,
+      "protocol": null,
+      "cve_ids": [],
+      "cwe_ids": [],
+      "nist_references": [],
+      "evidence": {},
+      "remediation": "Enable firewall in System Preferences",
+      "remediation_complexity": "medium",
+      "discovered_at": "2025-12-15T15:06:02.522023Z",
+      "scanner_module": "standalone_scanner",
+      "confidence": 1.0
+    }
+  ],
+  "total_vulnerabilities": 1,
+  "critical_count": 0,
+  "high_count": 0,
+  "medium_count": 1,
+  "low_count": 0,
+  "info_count": 0,
+  "scanned_services": [],
+  "scanned_ports": [
+    21,
+    22,
+    23,
+    80,
+    443,
+    445,
+    3306,
+    3389,
+    5432
+  ],
+  "os_info": {
+    "os": "Darwin",
+    "version": "23.6.0",
+    "architecture": "x86_64"
+  }
+}

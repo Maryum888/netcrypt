@@ -1,0 +1,16 @@
+agent/venv/*
+agent/reports/*
+backend/venv/*
+frontend/node_modules/*
+chat.txt
+
+# Report code is needed by the agent; generated reports stay ignored
+!agent/reports/*.py
+
+# Local settings, databases and generated files
+backend/.env
+frontend/.env
+*.db
+*.log
+__pycache__/
+.DS_Store

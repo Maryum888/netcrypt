@@ -1,0 +1,223 @@
+{
+  "scan_id": "e33373af-8c61-4ec4-baf9-8c232b3bd015",
+  "agent_id": "b4171a45-b4d9-4c76-92c9-c25ee8137c53",
+  "agent_hostname": "Apples-MacBook-Pro.local",
+  "agent_ip": "192.168.1.8",
+  "scan_started_at": "2025-12-15T17:34:41.877681",
+  "scan_completed_at": "2025-12-15T17:34:50.816125",
+  "vulnerabilities": [
+    {
+      "title": "Certificate Scan Error",
+      "description": "Error scanning certificate: [Errno 61] Connection refused",
+      "category": "crypto",
+      "type": "weak_algorithm",
+      "risk_level": "info",
+      "affected_resource": "192.168.1.8:443",
+      "port": 443,
+      "evidence": {
+        "error": "[Errno 61] Connection refused"
+      },
+      "remediation": "Manual inspection may be required",
+      "cwe_ids": [
+        "CWE-327"
+      ],
+      "cve_ids": [],
+      "nist_references": [],
+      "discovered_at": "2025-12-15T17:34:50.815929",
+      "scanner_module": "crypto_scanner",
+      "confidence": 1.0,
+      "remediation_complexity": "medium"
+    },
+    {
+      "title": "Certificate Scan Error",
+      "description": "Error scanning certificate: [Errno 61] Connection refused",
+      "category": "crypto",
+      "type": "weak_algorithm",
+      "risk_level": "info",
+      "affected_resource": "192.168.1.8:8443",
+      "port": 8443,
+      "evidence": {
+        "error": "[Errno 61] Connection refused"
+      },
+      "remediation": "Manual inspection may be required",
+      "cwe_ids": [
+        "CWE-327"
+      ],
+      "cve_ids": [],
+      "nist_references": [],
+      "discovered_at": "2025-12-15T17:34:50.815963",
+      "scanner_module": "crypto_scanner",
+      "confidence": 1.0,
+      "remediation_complexity": "medium"
+    },
+    {
+      "title": "Certificate Scan Error",
+      "description": "Error scanning certificate: [Errno 61] Connection refused",
+      "category": "crypto",
+      "type": "weak_algorithm",
+      "risk_level": "info",
+      "affected_resource": "192.168.1.8:993",
+      "port": 993,
+      "evidence": {
+        "error": "[Errno 61] Connection refused"
+      },
+      "remediation": "Manual inspection may be required",
+      "cwe_ids": [
+        "CWE-327"
+      ],
+      "cve_ids": [],
+      "nist_references": [],
+      "discovered_at": "2025-12-15T17:34:50.815973",
+      "scanner_module": "crypto_scanner",
+      "confidence": 1.0,
+      "remediation_complexity": "medium"
+    },
+    {
+      "title": "Certificate Scan Error",
+      "description": "Error scanning certificate: [Errno 61] Connection refused",
+      "category": "crypto",
+      "type": "weak_algorithm",
+      "risk_level": "info",
+      "affected_resource": "192.168.1.8:995",
+      "port": 995,
+      "evidence": {
+        "error": "[Errno 61] Connection refused"
+      },
+      "remediation": "Manual inspection may be required",
+      "cwe_ids": [
+        "CWE-327"
+      ],
+      "cve_ids": [],
+      "nist_references": [],
+      "discovered_at": "2025-12-15T17:34:50.815981",
+      "scanner_module": "crypto_scanner",
+      "confidence": 1.0,
+      "remediation_complexity": "medium"
+    },
+    {
+      "title": "Certificate Scan Error",
+      "description": "Error scanning certificate: [Errno 61] Connection refused",
+      "category": "crypto",
+      "type": "weak_algorithm",
+      "risk_level": "info",
+      "affected_resource": "192.168.1.8:990",
+      "port": 990,
+      "evidence": {
+        "error": "[Errno 61] Connection refused"
+      },
+      "remediation": "Manual inspection may be required",
+      "cwe_ids": [
+        "CWE-327"
+      ],
+      "cve_ids": [],
+      "nist_references": [],
+      "discovered_at": "2025-12-15T17:34:50.815988",
+      "scanner_module": "crypto_scanner",
+      "confidence": 1.0,
+      "remediation_complexity": "medium"
+    },
+    {
+      "title": "Firewall Disabled",
+      "description": "macOS packet filter (pf) firewall is disabled",
+      "category": "host",
+      "type": "misconfiguration",
+      "risk_level": "medium",
+      "affected_resource": "localhost",
+      "evidence": {
+        "firewall": "pf",
+        "status": "disabled"
+      },
+      "remediation": "Enable firewall in System Preferences > Security & Privacy",
+      "cwe_ids": [
+        "CWE-16"
+      ],
+      "cve_ids": [],
+      "nist_references": [],
+      "discovered_at": "2025-12-15T17:34:50.816000",
+      "scanner_module": "host_scanner",
+      "confidence": 1.0,
+      "remediation_complexity": "medium"
+    },
+    {
+      "title": "Outdated Software Packages (40 packages)",
+      "description": "40 Homebrew packages have available updates",
+      "category": "host",
+      "type": "outdated_software",
+      "risk_level": "medium",
+      "affected_resource": "Homebrew packages",
+      "evidence": {
+        "outdated_count": 40,
+        "packages": [
+          "abseil",
+          "atlassian/acli/acli",
+          "c-ares",
+          "composer",
+          "docker",
+          "docker-completion",
+          "docker-compose",
+          "ffmpeg",
+          "freetds",
+          "frei0r"
+        ]
+      },
+      "remediation": "Update packages using: brew upgrade",
+      "cwe_ids": [
+        "CWE-1104"
+      ],
+      "cve_ids": [],
+      "nist_references": [],
+      "discovered_at": "2025-12-15T17:34:50.816007",
+      "scanner_module": "host_scanner",
+      "confidence": 1.0,
+      "remediation_complexity": "medium"
+    },
+    {
+      "title": "FileVault Disk Encryption Disabled",
+      "description": "Full disk encryption is not enabled",
+      "category": "host",
+      "type": "misconfiguration",
+      "risk_level": "medium",
+      "affected_resource": "FileVault",
+      "evidence": {
+        "filevault_status": "off"
+      },
+      "remediation": "Enable FileVault in System Preferences > Security & Privacy",
+      "cwe_ids": [
+        "CWE-16"
+      ],
+      "cve_ids": [],
+      "nist_references": [],
+      "discovered_at": "2025-12-15T17:34:50.816012",
+      "scanner_module": "host_scanner",
+      "confidence": 1.0,
+      "remediation_complexity": "medium"
+    }
+  ],
+  "total_vulnerabilities": 8,
+  "critical_count": 0,
+  "high_count": 0,
+  "medium_count": 3,
+  "low_count": 0,
+  "info_count": 5,
+  "scanned_services": [
+    "TLS:443",
+    "TLS:8443",
+    "TLS:993",
+    "TLS:995",
+    "TLS:990"
+  ],
+  "scanned_ports": [
+    443,
+    8443,
+    993,
+    995,
+    990
+  ],
+  "os_info": {
+    "os": "Darwin",
+    "version": "Darwin Kernel Version 23.6.0: Thu Apr 24 20:26:36 PDT 2025; root:xnu-10063.141.1.705.2~1/RELEASE_X86_64",
+    "release": "23.6.0",
+    "architecture": "x86_64",
+    "hostname": "Apples-MacBook-Pro.local"
+  }
+}

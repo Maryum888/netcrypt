@@ -1,0 +1,13 @@
+{
+  "admin_url": "http://192.168.1.100:8000",
+  "api_key": "agent-api-key-change-this-in-production",
+  "auto_scan_on_startup": false,
+  "scan_interval_hours": 24,
+  "scan_config": {
+    "scan_crypto": true,
+    "scan_network": true,
+    "scan_host": true,
+    "port_range": "1-1000",
+    "submit_to_admin": true
+  }
+}
